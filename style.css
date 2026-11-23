@@ -220,7 +220,7 @@ section { padding-block: clamp(56px, 9vw, 110px); }
 .emporter h1, .emporter h2 { color: #fff; }
 .emporter .surtitre { color: var(--beige-logo); opacity: .75; }
 .emporter-grille { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: center; }
-.emporter-grille > img { border-radius: var(--rayon); aspect-ratio: 4 / 5; object-fit: cover; width: 100%; }
+.emporter-grille > img { border-radius: var(--rayon); aspect-ratio: 3 / 2; object-fit: cover; width: 100%; }
 .etapes { list-style: none; counter-reset: etape; padding: 0; margin: 1.6em 0 1.8em; display: grid; gap: 16px; }
 .etapes li { counter-increment: etape; display: grid; grid-template-columns: 44px 1fr; column-gap: 14px; }
 .etapes li::before {
